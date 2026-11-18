@@ -4,7 +4,7 @@ vll v = {1, 2, 5, 9, 20, 100};
 ll key = 5;
 
 // lower_bound (v[i] >= key と初めてなるようなイテレータを返す)
-auto it_lower = lower_bound(all(v), key);
+auto it_lower = lower_bound(ALL(v), key);
 if (it_lower != v.end()) {
     cout << *it_lower << endl; // 値の表示(5)
 } else {
@@ -17,7 +17,7 @@ it_lower - v.begin() でvの要素でkey未満の値の個数が分かる。
 v.end() - it_lower   でvの要素でkey以上の値の個数が分かる。
 
 // upper_bound (v[i] > key と初めてなるようなイテレータを返す)
-auto it_upper = upper_bound(all(v), key);
+auto it_upper = upper_bound(ALL(v), key);
 if (it_upper != v.end()) {
     cout << *it_upper << endl; // 値の表示(9)
 } else {

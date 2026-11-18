@@ -15,13 +15,13 @@ struct Compressor {
 
     // コンストラクタ: 構築時に座圧まで済ませる
     Compressor(vector<T> v) : vals(v) {
-        sort(all(vals));
-        vals.erase(unique(all(vals)), vals.end());
+        sort(ALL(vals));
+        vals.erase(unique(ALL(vals)), vals.end());
     }
 
     // 値 x が何番目か(0-indexed)を返す
     int get(T x) const {
-        return lower_bound(all(vals), x) - vals.begin();
+        return lower_bound(ALL(vals), x) - vals.begin();
     }
 
     // 座圧後の i 番目の元の値を返す（逆変換）
